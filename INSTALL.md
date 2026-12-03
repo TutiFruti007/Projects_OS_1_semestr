@@ -10,9 +10,7 @@
 
 
 
-1\. Скачайте архив `FinanceApp-win-x64.zip` из раздела
-
-&#x20;  \[Releases](https://github.com/TutiFruti007/Projects\_OS\_1\_semestr/releases).
+1\. Скачайте папку publish, запустите файл exe
 
 2\. Распакуйте в любую папку.
 
