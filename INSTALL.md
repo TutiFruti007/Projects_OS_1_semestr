@@ -1,8 +1,8 @@
-\# Установка и сборка
+# Установка и сборка
 
 
 
-\## Вариант 1: без установки .NET (готовый exe)
+## Вариант 1: без установки .NET (готовый exe)
 
 
 
@@ -24,11 +24,11 @@
 
 
 
-\## Вариант 2: сборка из исходников (нужен .NET SDK)
+## Вариант 2: сборка из исходников (нужен .NET SDK)
 
 
 
-\### Что нужно
+### Что нужно
 
 \- .NET SDK 8.0 или новее — скачать с \[dotnet.microsoft.com](https://dotnet.microsoft.com/download)
 
@@ -46,7 +46,7 @@ dotnet --version
 
 
 
-\### Клонирование
+### Клонирование
 
 ```bash
 
@@ -58,7 +58,7 @@ cd Projects\_OS\_1\_semestr
 
 
 
-\### Обычная сборка
+### Обычная сборка
 
 ```bash
 
@@ -70,7 +70,7 @@ dotnet build FinanceApp.slnx
 
 
 
-\### Запуск
+### Запуск
 
 ```bash
 
@@ -80,7 +80,7 @@ dotnet run --project FinanceApp
 
 
 
-\### Сборка exe (без необходимости ставить .NET у пользователя)
+### Сборка exe (без необходимости ставить .NET у пользователя)
 
 ```bash
 
@@ -96,7 +96,7 @@ dotnet publish FinanceApp.slnx -c Release -r win-x64 --self-contained true -o ./
 
 
 
-\## Тесты
+## Тесты
 
 ```bash
 
